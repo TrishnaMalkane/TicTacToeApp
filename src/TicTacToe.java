@@ -1,4 +1,4 @@
-public class TicTacToeApp {
+public class TicTacToe {
 
     static char[][] board = new char[3][3];
 
